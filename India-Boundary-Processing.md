@@ -51,7 +51,9 @@ Add it to column A here: https://docs.google.com/spreadsheets/d/1JCMZ2LSaLd92Yj2
 
 
 ### Grab the boundaries
+
 `git checkout reconciling -- boundaries/build/<state>-ac`
+
 `git reset HEAD .`
 
 ### Rename them so they're prefixed -ur
