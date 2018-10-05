@@ -56,7 +56,7 @@ Add it to column A here: https://docs.google.com/spreadsheets/d/1JCMZ2LSaLd92Yj2
 
 `git reset HEAD .`
 
-### Rename them so they're prefixed -ur
+### Rename them so they're suffixed -ur
 `rename -n 's/\./-ur\./' boundaries/build/<state>-ac/<state>-ac.*`
 
 `rename 's/\./-ur\./' boundaries/build/<state>-ac/<state>-ac.*`
