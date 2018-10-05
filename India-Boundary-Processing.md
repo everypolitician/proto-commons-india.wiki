@@ -2,6 +2,12 @@
 
 ## python
 
+setup a virtual env
+
+`pip install fiona`
+
+`pip install requests`
+
 ## QGIS
 
 ### Adding a custom function to fix ID strings
@@ -88,5 +94,6 @@ Get all missing local names in.
 ### Fix Geometries
 
 commons-boundaries repo
+
 use `$ ./check-shp path/to/shp` in `bin` to check validity.
 Welcome to the proto-commons-india wiki!
