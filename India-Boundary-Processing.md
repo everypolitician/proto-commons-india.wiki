@@ -47,6 +47,8 @@ All the layers that reference
 ### Create a new branch
 `git checkout -b <state>-assembly`
 
+Add it to column A here: https://docs.google.com/spreadsheets/d/1JCMZ2LSaLd92Yj2uQQzeHtIfTimd3f0hOpE-CgRmQao/edit#gid=0
+
 
 ### Grab the boundaries
 `git checkout reconciling -- boundaries/build/<state>-ac`
