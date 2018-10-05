@@ -58,6 +58,7 @@ Add it to column A here: https://docs.google.com/spreadsheets/d/1JCMZ2LSaLd92Yj2
 
 ### Rename them so they're prefixed -ur
 `rename -n 's/\./-ur\./' boundaries/build/<state>-ac/<state>-ac.*`
+
 `rename 's/\./-ur\./' boundaries/build/<state>-ac/<state>-ac.*`
 
 ### Fix the MS_FB/MS_FB_ID if *needed*
