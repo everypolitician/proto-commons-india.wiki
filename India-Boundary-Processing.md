@@ -79,9 +79,9 @@ cd boundaries/scripts
 
 
 
-`pipenv run ./add-hindi-names ../build/<state>/<state>-reconciled.csv ../build/<state>/<state>-reconciled.csv`
+`pipenv run ./add-hindi-names ../build/<state>/<state>-reconciled.csv ../build/<state>/<state>-ac.csv`
 
-Get all local names in.
+Get all missing local names in.
 
 `pipenv run ./join-csv-to-shp -d ../build/<state>/`
 
