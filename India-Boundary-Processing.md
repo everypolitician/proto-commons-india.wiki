@@ -13,30 +13,30 @@ All the layers that reference
 - Click `New file` and give it a name.
 - C&P the following:
 ```
+"""
+Fix India IDs
+"""
+
+from qgis.core import *
+from qgis.gui import *
+
+
+@qgsfunction(args='auto', group='Custom')
+def fix_india_id(id, feature, parent):
     """
-    Fix India IDs
+    Fix "MS_FB" and "MS_FB_PARE fields in India
     """
+    fixes = {
+        'country:in/state:ct': 'country:in/state:cs',
+        'country:in/state:ts': 'country:in/state:tg',
+        'country:in/state:uk': 'country:in/state:ut',
+        'country:in/state:od': 'country:in/state:or',
+        'union-territory': 'territory'
+    }
+    for old, new in fixes.items():
+        id = id.replace(old, new)
 
-    from qgis.core import *
-    from qgis.gui import *
-
-
-    @qgsfunction(args='auto', group='Custom')
-    def fix_india_id(id, feature, parent):
-        """
-        Fix "MS_FB" and "MS_FB_PARE fields in India
-        """
-        fixes = {
-                    'country:in/state:ct': 'country:in/state:cs',
-                    'country:in/state:ts': 'country:in/state:tg',
-                    'country:in/state:uk': 'country:in/state:ut',
-                    'country:in/state:od': 'country:in/state:or',
-                    'union-territory': 'territory'
-                }
-        for old, new in fixes.items():
-            id = id.replace(old, new)
-
-        return id
+    return id
 ```
 - Click `Load`
 - Done.
