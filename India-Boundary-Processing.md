@@ -95,6 +95,16 @@ Get all missing local names in.
 `./join-csv-to-shp -d ../build/<state>/`
 
 
+### Commits
+
+There should be four commits for each set of boundaries:
+|Commit Message|Commit files|
+|--------------|------------|
+|`Add csv for <state> assembly constituencies.`|bouundaries/build/<state>/<state>-ac.csv|
+- `Add shp for <state> assembly constituencies.`
+- `Add licence for <state> assembly constituencies.`
+- `Add metadata for <state> assembly constituencies.`
+
 
 ### Fix Geometries -> Don't worry about this! 
 
