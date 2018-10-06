@@ -1,3 +1,5 @@
+This should be enough to get doing, and keep you right but feel free to edit and annotate as required. 
+
 # Setup
 
 ## python
@@ -112,4 +114,4 @@ There should be four commits for each set of boundaries:
 [commons boundaries rep](https://github.com/everypolitician/commons-boundaries)
 
 use `$ ./check-shp path/to/shp` in `bin` to check validity.
-Welcome to the proto-commons-india wiki!
+
