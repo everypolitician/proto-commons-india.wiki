@@ -90,11 +90,13 @@ Run from within your venv:
 
 Get all missing local names in.
 
-### Join local names and WIKIDATA ids to 
+### Join local names and WIKIDATA ids to the Shapefile
 
 `./join-csv-to-shp -d ../build/<state>/`
 
-### Fix Geometries
+
+
+### Fix Geometries -> Don't worry about this! 
 
 commons-boundaries repo
 
