@@ -102,7 +102,7 @@ There should be four commits for each set of boundaries:
 |Commit Message|Commit files|
 |--------------|------------|
 |`Add csv for <state> assembly constituencies.`| `boundaries/build/<state>/<state>-ac.csv` |
-|`Add shp for <state> assembly constituencies.`| `boundaries/build/<state>/<state>-ac.shp` `boundaries/build/<state>/<state>-ac.dbf` `boundaries/build/<state>/<state>-ac.shx` |
+|`Add shp for <state> assembly constituencies.`| `boundaries/build/<state>/<state>-ac.shp` `boundaries/build/<state>/<state>-ac.dbf` `boundaries/build/<state>/<state>-ac.shx` `boundaries/build/<state>/<state>-ac.cpg` `boundaries/build/<state>/<state>-ac.prj` etc etc etc|
 |`Add licence for <state> assembly constituencies.`| `boundaries/build/<state>/<state>-ac-COPYRIGHT` |
 |`Add metadata for <state> assembly constituencies.`| `boundaries/build/index.json` |
 
