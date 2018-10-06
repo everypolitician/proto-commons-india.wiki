@@ -80,16 +80,19 @@ This will be for the Union Territories, Telangana, Uttarakhand, Odisha
     - Select: update field "MS_FB"
         `fix_india_ids("MS_FB")`
 
+### Get local names
 
 cd boundaries/scripts
 
+Run from within your venv:
 
-
-`pipenv run ./add-hindi-names ../build/<state>/<state>-reconciled.csv ../build/<state>/<state>-ac.csv`
+`./add-hindi-names ../build/<state>/<state>-reconciled.csv ../build/<state>/<state>-ac.csv`
 
 Get all missing local names in.
 
-`pipenv run ./join-csv-to-shp -d ../build/<state>/`
+### Join local names and WIKIDATA ids to 
+
+`./join-csv-to-shp -d ../build/<state>/`
 
 ### Fix Geometries
 
