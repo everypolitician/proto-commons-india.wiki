@@ -101,11 +101,11 @@ There should be four commits for each set of boundaries:
 
 |Commit Message|Commit files|
 |--------------|------------|
-|`Add csv for <state> assembly constituencies.`|bouundaries/build/<state>/<state>-ac.csv|
-
-- `Add shp for <state> assembly constituencies.`
-- `Add licence for <state> assembly constituencies.`
-- `Add metadata for <state> assembly constituencies.`
+|`Add csv for <state> assembly constituencies.`| `boundaries/build/<state>/<state>-ac.csv` |
+|-------------|-----------------------|
+|`Add shp for <state> assembly constituencies.`||
+|`Add licence for <state> assembly constituencies.`| `boundaries/build/<state>/<state>-ac-COPYRIGHT` |
+|`Add metadata for <state> assembly constituencies.`| `boundaries/build/index.json` |
 
 
 ### Fix Geometries -> Don't worry about this! 
