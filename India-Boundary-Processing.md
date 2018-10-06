@@ -109,7 +109,7 @@ There should be four commits for each set of boundaries:
 
 ### Fix Geometries -> Don't worry about this! 
 
-commons-boundaries repo
+[commons boundaries rep](https://github.com/everypolitician/commons-boundaries)
 
 use `$ ./check-shp path/to/shp` in `bin` to check validity.
 Welcome to the proto-commons-india wiki!
