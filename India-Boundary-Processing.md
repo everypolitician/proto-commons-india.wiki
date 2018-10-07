@@ -2,7 +2,7 @@ This should be enough to get doing, and keep you right but feel free to edit and
 
 # Setup
 
-## python
+## Python
 
 setup a virtual env
 
@@ -48,6 +48,11 @@ def fix_india_id(id, feature, parent):
 ```
 - Click `Load`
 - Done.
+
+## Git
+
+Sticking `**/*-reconciled.csv` and `**/*-ur.*` in you .gitignore will make `git status` skip the processing files. 
+ 
 
 
 # Workflow
