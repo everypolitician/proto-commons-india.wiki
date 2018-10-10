@@ -35,7 +35,7 @@ def fix_india_id(id, feature, parent):
     Fix "MS_FB" and "MS_FB_PARE fields in India
     """
     fixes = {
-        'country:in/state:ct': 'country:in/state:cs',
+        'country:in/state:cs': 'country:in/state:ct',
         'country:in/state:ts': 'country:in/state:tg',
         'country:in/state:uk': 'country:in/state:ut',
         'country:in/state:od': 'country:in/state:or',
